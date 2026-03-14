@@ -23,7 +23,7 @@ def add_documents(collection, chunks):
     collection.add(documents=texts, ids=ids, metadatas=metadatas)
     print(f"💾 Stored {len(texts)} chunks in vector database")
 
-def search_documents(collection, query: str, n_results: int = 3):
+def search_documents(collection, query: str, n_results: int = 10):
     """Search for the most relevant chunks for a query."""
     results = collection.query(query_texts=[query], n_results=n_results)
     return results["documents"][0]  # return list of relevant text chunks
