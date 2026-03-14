@@ -6,7 +6,7 @@ from src.rag_pipeline import ask_question
 # Test 1: Document splitting works correctly
 def test_split_documents():
     mock_doc = MagicMock()
-    mock_doc.page_content = "This is a test document. " * 50
+    mock_doc.page_content = "This is a test document. " * 1000
     mock_doc.metadata = {}
     
     chunks = split_documents([mock_doc])
