@@ -24,8 +24,8 @@ def load_documents(data_folder: str):
 def split_documents(documents):
     """Split documents into smaller chunks."""
     splitter = RecursiveCharacterTextSplitter(
-        chunk_size=500,       # each chunk = ~500 characters
-        chunk_overlap=50      # chunks overlap a little so context isn't lost
+        chunk_size=1500,       # each chunk = ~500 characters
+        chunk_overlap=250      # chunks overlap a little so context isn't lost
     )
     chunks = splitter.split_documents(documents)
     print(f"📦 Created {len(chunks)} chunks from {len(documents)} documents")
